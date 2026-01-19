@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  /* Spiritual Luxury Palette */
+  --background: #F5F5F0; /* Warm Beige */
+  --foreground: #1A1A1A; /* Dark Charcoal */
+  
+  --card: #FFFFFF;
+  --card-foreground: #1A1A1A;
+  
+  --primary: #2D2D2D;
+  --primary-foreground: #F5F5F0;
+  
+  --muted: #E5E5E0;
+  --muted-foreground: #666660;
+  
+  --accent: #D4C5A9;
+  --accent-foreground: #1A1A1A;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
